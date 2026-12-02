@@ -20,8 +20,8 @@ Een ? in onderstaand overzicht betekent 'ik heb het (nog) niet kunnen vinden'.
 |Linux                     |✔️    |❌      |✔️   |❌             |❌        |✔️  |❌  |
 |OSX                       |✔️    |❌      |✔️   |❌             |❌        |✔️  |❌  |
 |**[Forum](#forum)**                 |       |        |      |               |          |     |    |
-|Gebruikers                |[10300](https://forum.rocrail.net/viewforum.php?f=95)  |[4000](https://www.koploperforum.nl/)    |[8000](https://www.berros.eu/itrain/forum/)  |[22000](https://www.freiwald.com/forum/)⚠️[830](http://www.dutchroco.nl/)|[22000](https://www.windigipet.de/foren/index.php?action=forum#c1)     |[8500](https://groups.io/g/jmriusers)|?   |
-|Berichten                 |[256000](https://forum.rocrail.net/viewforum.php?f=95) |[50000](https://www.koploperforum.nl/)   |[170000](https://www.berros.eu/itrain/forum/)|[240000](https://www.freiwald.com/forum/)⚠️[11000](http://www.dutchroco.nl/)|[240000](https://www.windigipet.de/foren/index.php?action=forum#c1)    |[34000](https://groups.io/g/jmriusers)|?   |
+|Gebruikers                |[11700](https://forum.rocrail.net/viewforum.php?f=95)  |[4000](https://www.koploperforum.nl/)    |[8300](https://www.berros.eu/itrain/forum/)  |[22000](https://www.freiwald.com/forum/)⚠️[870](http://www.dutchroco.nl/)|[12700](https://www.windigipet.de/foren/index.php?action=forum#c1)     |[8500](https://groups.io/g/jmriusers)|?   |
+|Berichten                 |[272000](https://forum.rocrail.net/viewforum.php?f=95) |[52000](https://www.koploperforum.nl/)   |[180000](https://www.berros.eu/itrain/forum/)|[245000](https://www.freiwald.com/forum/)⚠️[11500](http://www.dutchroco.nl/)|[254000](https://www.windigipet.de/foren/index.php?action=forum#c1)    |[34000](https://groups.io/g/jmriusers)|?   |
 |**[Video](#ondersteuning)**         |       |        |      |               |          |     |
 |Video's      |[Albert 48](https://www.youtube.com/c/AlbertGrit/videos) |[van den Burg 16](https://www.youtube.com/channel/UCkvh0krgm9D3vl87qfyJgXA/videos)|[Fuller 52](https://www.youtube.com/channel/UC9iZzS78ZpATbICDKWD8bAA/videos)|[Rudy 58](https://www.youtube.com/channel/UC8z5SHQhi9veBOAaFPZffNA/videos)|[WDP 34](https://www.windigipet.de/foren/index.php?page=menu_de_0851_00_00_page_video_workshops)    ||[mappe4 4](https://www.youtube.com/user/Wintrackv11/videos)
 |Max. views      |106K |6k2 |24k|79k|79k|79k|6k2|
@@ -58,7 +58,7 @@ Nadat hierboven niet-functionele aspecten van de verschillende programma's zijn 
 |[Visualisatie](#visualisatie)|&euro; + &euro;|❌|❌|❌|✔️|?|?|
 |[Samengestelde componenten](#Samengestelde-componenten)|❌|❌|❌|❌|✔️|❌|
 |Brug- en tunnelsymbolen|❌|❌|❌|❌|✔️|❌|
-|GUI-symbolen aanpasbaar|?|?|?|?|?|?|
+|GUI-symbolen aanpasbaar|?|?|?|?|✔️|?|
 
 
 

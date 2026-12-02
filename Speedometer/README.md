@@ -494,6 +494,8 @@ void loop() {
 }
 ```
 
+## Praktisch probleem: powerbank
+Om de speedometer los van een laptop te gebruiken is een powerbank aangeschaft (Trust 20.000 mAh). Helaas schakelde deze powerbank automatisch af vanwege het te lage stroomverbruik van de speedometer. Daarom zijn 2 weerstanden van 220 &#x2126; over de 5V en GND gezet.
 
 
 
@@ -988,3 +990,6 @@ void loop() {
   }
 }
 ```
+
+## Practiacl problem: powerbank
+In order to use the speedometer without a laptop a powerbank was used. Unfortunately the powerbank disconnected itself due to low power consumption. Therefore 2 resistors of 220 &#x2126; were placed between 5V and GND. 

@@ -12,18 +12,17 @@ Eddy Luursema Februari 2022
 5. [Kopen of bouwen van schakeldecoders](/BuyorDIYSignaldecoders/README.md)
 6. [ArSigDec](/DCCNext/README.md) gebruik, programmering en RocRail toepassen van de ArCoMoRa schakeldecoder     
 7. [Tafelconstructie](/Table/README.md)
-8. [Treinbesturingsprogramma's](/TrainControl/README.md)
-9. [DCC-sniffers](./DCCsniffers/README.md)
-10. [Loconet sniffer](./Loconet/README.md)
-11. [DCCplusplus](./DCCplusplus/README.md)
-12. [Gereedschappen](./Hardwaretooling/README.md)
-13. [Oscilloscoop en logic analyzer](./OscilloscopeLogicAnalyzer/README.md)
-14. [Softwaretooling](./Softwaretooling.md) met tips voor instellingen
-15. [Fritzing](./Fritzing/README.md) teken elektrische schema's en het maken van eigen onderdelen zoals de DR4018 en seinen
-16. [Projecten](./Projects.md) in de toekomst
-17. Gebruik van [github en github-desktop](/Github/README.md) voor documentatie
-18. [Arduino cursus](/ArduinoCourse/README.md)
-19. [Speedometer](/Speedometer/README.md)
+8. [DCC-sniffers](./DCCsniffers/README.md)
+9. [Loconet sniffer](./Loconet/README.md)
+10. [DCCplusplus](./DCCplusplus/README.md)
+11. [Gereedschappen](./Hardwaretooling/README.md)
+12. [Oscilloscoop en logic analyzer](./OscilloscopeLogicAnalyzer/README.md)
+13. [Softwaretooling](./Softwaretooling.md) met tips voor instellingen
+14. [Fritzing](./Fritzing/README.md) teken elektrische schema's en het maken van eigen onderdelen zoals de DR4018 en seinen
+15. [Projecten](./Projects.md) in de toekomst
+16. Gebruik van [github en github-desktop](/Github/README.md) voor documentatie
+17. [Arduino cursus](/ArduinoCourse/README.md)
+18. [Speedometer](/Speedometer/README.md)
 
 # ![English flag](./images/gb.gif)English
 
@@ -37,15 +36,14 @@ Eddy Luursema  February 2022
 5. [Buy or DIY  switching decoders](/BuyorDIYSignaldecoders/README.md#English)
 6. [ArSigDec](/DCCNext/README.md#English) usage, programming and RocRail configuration of the ArCoMoRa accessory decoder     
 7. [Table design](/Table/README.md#English)
-8. [Trein control programs](/TrainControl/README.md)
-9. [DCC sniffers](./DCCsniffers/README.md#English)
-10. [Loconet sniffer](./Loconet/README.md)
-11. [DCCplusplus](./DCCplusplus/README.md#English)
-12. [Hardware tools](./Hardwaretooling/README.md#English)
-13. [Oscilloscope and logic analyzer](./OscilloscopeLogicAnalyzer/README.md)
-14. [Software tooling](./Softwaretooling.md#English) with hints for configuration settings
-15. [Fritzing](./Fritzing/README.md#English) drawing elektrical schemas and creating your own parts like the DR4018 and signals
-16. [Projects](./Projects.md#English) in the futuure
-17. Using [github and github-desktop](/Github/README.md#English) for documentation
-18. [Arduino course](/ArduinoCourse/README.md#English)
-19. [Speedometer](/Speedometer/README.md)
+8. [DCC sniffers](./DCCsniffers/README.md#English)
+9. [Loconet sniffer](./Loconet/README.md)
+10. [DCCplusplus](./DCCplusplus/README.md#English)
+11. [Hardware tools](./Hardwaretooling/README.md#English)
+12. [Oscilloscope and logic analyzer](./OscilloscopeLogicAnalyzer/README.md)
+13. [Software tooling](./Softwaretooling.md#English) with hints for configuration settings
+14. [Fritzing](./Fritzing/README.md#English) drawing elektrical schemas and creating your own parts like the DR4018 and signals
+15. [Projects](./Projects.md#English) in the futuure
+16. Using [github and github-desktop](/Github/README.md#English) for documentation
+17. [Arduino course](/ArduinoCourse/README.md#English)
+18. [Speedometer](/Speedometer/README.md)
