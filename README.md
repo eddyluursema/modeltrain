@@ -3,7 +3,7 @@
 [Navigate to English version](#English)
 
 In deze repository worden diverse onderwerpen rondom mijn modelspoorbaan beschreven. Plaatjes zijn zelf gemaakt; indien ze van derden zijn staat de bron vermeld.
-Eddy Luursema Februari 2022
+Eddy Luursema December 2026
 
 1. [Eerste stappen](/FirstSteps/README.md) keuzes en aanschaf treinspullen
 2. [DR5000](/DR5000/README.md) gebruik, programmering en RocRail toepassen van het Digikeijs Command station
@@ -27,7 +27,7 @@ Eddy Luursema Februari 2022
 # ![English flag](./images/gb.gif)English
 
 In this repository several subjects concerning my model railroad can be found. Most pictures are made by me; otherwise the source is mentioned.
-Eddy Luursema  February 2022
+Eddy Luursema  December 2026
 
 1. [First steps](/FirstSteps/README.md#English) choosing and buying train stuff  
 2. [DR5000](/DR5000/README.md#English) usage, programming and RocRail configuration of the Digikeijs Command Station
